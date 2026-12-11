@@ -2,3 +2,5 @@ Aluna: Maria Luiza pereira da silva
 curso: informática
 teste de atualização
 linha adicionada por B
+linha adicionada por A
+
